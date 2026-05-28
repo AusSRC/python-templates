@@ -24,3 +24,4 @@ cicd:
 	@echo "Running linting and formatting checks..."
 	@${MAKE} lint
 	@${MAKE} format
+	@${MAKE} test
